@@ -1,5 +1,3 @@
-
-![MARKETING PESSOAL](https://user-images.githubusercontent.com/111396466/185770810-e82f5233-0d1e-46c2-9a4c-0087891ec10e.png)
 # 1- O problema ou oportunidade percebida: 
 
 Manter quadrinhos e/ou gibis da maneira convencional, ou seja em formato físico, acaba gerando muitos problemas, como, ocupam muito espaço, sofrem alteração nas cores, podem sofrer danos e as páginas com o tempo vão ficando amareladas devido a oxidação de seus componentes.
@@ -92,4 +90,7 @@ Em relação à segurança, o software pretende garantir o máximo de segurança
 * Possuir  diversos títulos de quadrinhos e Gibis
 * Máxima segurança para os dados dos clientes
 * Traduções dos Gibis e quadrinhos em diversos idiomas
+
+# CANVAS
+![MARKETING PESSOAL](https://user-images.githubusercontent.com/111396466/185770810-e82f5233-0d1e-46c2-9a4c-0087891ec10e.png)
 
