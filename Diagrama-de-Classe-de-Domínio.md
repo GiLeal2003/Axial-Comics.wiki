@@ -1,2 +1,2 @@
 
-[TG1_GeekSquad.pdf](https://github.com/GiLeal2003/Axial-Comics/files/9570904/TG1_GeekSquad.pdf)
+![TG1_GeekSquad](https://user-images.githubusercontent.com/111396466/190291533-f50d84f1-321a-459a-bdd1-7ff76781bbfd.jpg)
