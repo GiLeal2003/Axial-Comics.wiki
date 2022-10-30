@@ -1,4 +1,4 @@
-### Diagrama de sequência inicial de dois casos de uso do sistema.
+Diagrama de sequência inicial de dois casos de uso do sistema.
 ## Diagrama 1
 ![SequenceDiagram_-_UC01](https://user-images.githubusercontent.com/111396466/198904165-acef1175-c32e-443c-8edb-d192c76ac285.jpg)
 ## Diagrama 2
